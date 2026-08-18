@@ -8,3 +8,17 @@ speed = 10
 lifes = 3
 
 points = 0
+
+class Snake():
+    def __init__(self):
+        self.SNAKE_WIDTH = SNAKE_WIDTH
+        self.SNAKE_HEIGHT = SNAKE_HEIGHT
+
+        self.size = snake_size
+        self.speed = speed
+        self.lifes = lifes
+
+    #adds to the size of the snake and return it's new value
+    def Grow_size(size):
+        size += 1
+        return size
